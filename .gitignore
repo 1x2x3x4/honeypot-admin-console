@@ -1,0 +1,27 @@
+node_modules
+.DS_Store
+dist
+dist-ssr
+*.local
+.cursorrules
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Reports and local traces
+coverage
+playwright-report
+test-results
+attack-logs-trace*.json
+
+# Local agent instructions can contain machine-specific operations notes
+AGENTS.md
+
+# Auto-generated files
+src/types/import/auto-imports.d.ts
+src/types/import/components.d.ts
+.auto-import.json
+auto-imports.d.ts
+components.d.ts

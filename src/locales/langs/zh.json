@@ -1,0 +1,723 @@
+{
+  "httpMsg": {
+    "unauthorized": "未授权访问，请重新登录",
+    "forbidden": "禁止访问该资源",
+    "notFound": "请求的资源不存在",
+    "methodNotAllowed": "请求方法不允许",
+    "requestTimeout": "请求超时，请稍后重试",
+    "internalServerError": "服务器内部错误，请稍后重试",
+    "badGateway": "网关错误，请稍后重试",
+    "serviceUnavailable": "服务暂时不可用，请稍后重试",
+    "gatewayTimeout": "网关超时，请稍后重试",
+    "requestCancelled": "请求已取消",
+    "networkError": "网络连接异常，请检查网络连接",
+    "requestFailed": "请求失败",
+    "requestConfigError": "请求配置错误"
+  },
+  "assistant": {
+    "title": "安全运营 AI 助手",
+    "offline": "服务不可用",
+    "ready": "只读实时分析",
+    "welcome": "我是安全运营只读助手，可查询攻击态势、来源 IP、国家、协议、Collector、MySQL、Redis 和主机资源。所有回答均来自当前系统 API，不会修改业务数据。",
+    "placeholder": "询问攻击态势、Collector、MySQL、Redis 或主机资源",
+    "send": "发送",
+    "clear": "清空",
+    "thinking": "正在读取实时安全运营数据...",
+    "error": "AI 助手接口不可用，请检查 FastAPI 服务。",
+    "sources": "数据来源",
+    "you": "你",
+    "bot": "安全运营 AI",
+    "quickTitle": "快捷问题",
+    "quickAttacks": "总结最近24小时攻击",
+    "quickCollector": "Collector 是否正常？",
+    "quickDatabase": "检查 MySQL 和 Redis 状态"
+  },
+  "topBar": {
+    "search": {
+      "title": "搜索"
+    },
+    "user": {
+      "userCenter": "个人中心",
+      "docs": "使用文档",
+      "github": "Github",
+      "lockScreen": "锁定屏幕",
+      "logout": "退出登录"
+    },
+    "guide": {
+      "title": "点击这里查看",
+      "theme": "主题风格",
+      "menu": "开启顶栏菜单",
+      "description": "等更多配置"
+    }
+  },
+  "common": {
+    "tips": "提示",
+    "cancel": "取消",
+    "confirm": "确定",
+    "logOutTips": "您是否要退出登录?"
+  },
+  "search": {
+    "placeholder": "搜索页面",
+    "historyTitle": "搜索历史",
+    "switchKeydown": "切换",
+    "selectKeydown": "选择",
+    "exitKeydown": "关闭"
+  },
+  "setting": {
+    "menuType": {
+      "title": "菜单布局",
+      "list": [
+        "垂直",
+        "水平",
+        "混合",
+        "双列"
+      ]
+    },
+    "theme": {
+      "title": "主题风格",
+      "list": [
+        "浅色",
+        "深色",
+        "系统"
+      ]
+    },
+    "menu": {
+      "title": "菜单风格"
+    },
+    "color": {
+      "title": "系统主题色"
+    },
+    "box": {
+      "title": "盒子样式",
+      "list": [
+        "边框",
+        "阴影"
+      ]
+    },
+    "container": {
+      "title": "容器宽度",
+      "list": [
+        "铺满",
+        "定宽"
+      ]
+    },
+    "basics": {
+      "title": "基础配置",
+      "list": {
+        "multiTab": "开启多标签栏",
+        "accordion": "侧边栏开启手风琴模式",
+        "collapseSidebar": "显示折叠侧边栏按钮",
+        "fastEnter": "显示快速入口",
+        "reloadPage": "显示重载页面按钮",
+        "breadcrumb": "显示全局面包屑导航",
+        "language": "显示多语言选择",
+        "progressBar": "显示顶部进度条",
+        "weakMode": "色弱模式",
+        "watermark": "全局水印",
+        "menuWidth": "菜单宽度",
+        "tabStyle": "标签页风格",
+        "pageTransition": "页面切换动画",
+        "borderRadius": "自定义圆角"
+      }
+    },
+    "tabStyle": {
+      "default": "默认",
+      "card": "卡片",
+      "google": "谷歌"
+    },
+    "transition": {
+      "list": {
+        "none": "无动画",
+        "fade": "淡入淡出",
+        "slideLeft": "左侧滑入",
+        "slideBottom": "下方滑入",
+        "slideTop": "上方滑入"
+      }
+    },
+    "actions": {
+      "resetConfig": "重置配置",
+      "copyConfig": "复制配置",
+      "copySuccess": "配置已复制到剪贴板，可粘贴到 src/config/setting.ts 文件中",
+      "copyFailed": "复制失败，请重试",
+      "resetFailed": "重置失败，请刷新页面后重试"
+    }
+  },
+  "notification": {
+    "title": "安全运营通知中心",
+    "markAllRead": "全部已读",
+    "empty": "暂无系统通知",
+    "unread": "{count} 条未读",
+    "source": {
+      "collector": "采集器",
+      "redis": "Redis",
+      "mysql": "MySQL",
+      "websocket": "WebSocket",
+      "attack": "攻击事件",
+      "system": "系统"
+    },
+    "collectorWaitingForSsh": {
+      "title": "采集器等待 SSH 隧道",
+      "message": "本地 Elasticsearch SSH 隧道未连通，采集器暂时无法读取新事件。"
+    },
+    "collectorWaitingForRedis": {
+      "title": "采集器等待 Redis",
+      "message": "Redis 当前不可用，采集通知无法通过 Redis Stream 发布。"
+    },
+    "collectorDuplicateBlocked": {
+      "title": "重复采集器已阻止",
+      "message": "已有采集器持有单实例锁，本实例已停止重复写入。"
+    },
+    "redisUnavailable": {
+      "title": "Redis 不可用",
+      "message": "实时通知通道不可用，WebSocket 可能回退到 MySQL 轮询。"
+    },
+    "mysqlUnavailable": {
+      "title": "MySQL 不可用",
+      "message": "MySQL 状态接口不可用，攻击历史和采集状态可能无法读取。"
+    },
+    "websocketRedis": {
+      "title": "实时通道已连接",
+      "message": "攻击 WebSocket 已连接，当前传输方式为 Redis。"
+    },
+    "attackBatch": {
+      "title": "收到新攻击批次",
+      "message": "实时通道收到 {count} 条新攻击事件。"
+    }
+  },
+  "notice": {
+    "title": "通知",
+    "btnRead": "标为已读",
+    "bar": [
+      "通知",
+      "消息",
+      "代办"
+    ],
+    "text": [
+      "暂无"
+    ],
+    "viewAll": "查看全部"
+  },
+  "worktab": {
+    "btn": {
+      "refresh": "刷新",
+      "fixed": "固定",
+      "unfixed": "取消固定",
+      "closeLeft": "关闭左侧",
+      "closeRight": "关闭右侧",
+      "closeOther": "关闭其他",
+      "closeAll": "关闭全部"
+    }
+  },
+  "login": {
+    "leftView": {
+      "title": "蜜罐安全运营平台",
+      "subTitle": "面向攻击日志查询、统计分析、采集状态和系统运维"
+    },
+    "title": "欢迎登录",
+    "subTitle": "蜜罐安全运营平台，助力安全运营与威胁洞察",
+    "roles": {
+      "super": "超级管理员",
+      "admin": "管理员",
+      "user": "普通用户"
+    },
+    "placeholder": {
+      "username": "请输入账号",
+      "password": "请输入密码",
+      "slider": "请拖动滑块完成验证"
+    },
+    "sliderText": "向右滑动完成验证",
+    "sliderSuccessText": "验证成功",
+    "rememberPwd": "记住账号",
+    "forgetPwd": "忘记密码",
+    "btnText": "登录",
+    "noAccount": "还没有账号？",
+    "register": "立即注册",
+    "success": {
+      "title": "登录成功",
+      "message": "欢迎回来"
+    },
+    "error": {
+      "noToken": "登录失败，服务端未返回访问令牌"
+    }
+  },
+  "forgetPassword": {
+    "title": "忘记密码？",
+    "subTitle": "输入您的电子邮件来重置您的密码",
+    "placeholder": "请输入您的电子邮件",
+    "submitBtnText": "提交",
+    "backBtnText": "返回"
+  },
+  "register": {
+    "title": "创建账号",
+    "subTitle": "欢迎加入我们，请填写以下信息完成注册",
+    "placeholder": {
+      "username": "请输入账号",
+      "email": "请输入邮箱",
+      "password": "请输入密码",
+      "confirmPassword": "请再次输入密码"
+    },
+    "rule": {
+      "confirmPasswordRequired": "请再次输入密码",
+      "passwordMismatch": "两次输入密码不一致!",
+      "usernameLength": "长度在 3 到 20 个字符",
+      "emailInvalid": "请输入有效邮箱地址",
+      "passwordLength": "密码长度不能小于 8 位",
+      "agreementRequired": "请同意隐私协议"
+    },
+    "agreeText": "我同意",
+    "privacyPolicy": "《隐私政策》",
+    "submitBtnText": "注册",
+    "hasAccount": "已有账号？",
+    "toLogin": "去登录",
+    "success": "注册成功，请使用新账号登录"
+  },
+  "lockScreen": {
+    "pwdError": "密码错误",
+    "lock": {
+      "inputPlaceholder": "请输入锁屏密码",
+      "btnText": "锁定"
+    },
+    "unlock": {
+      "inputPlaceholder": "请输入解锁密码",
+      "btnText": "解锁",
+      "backBtnText": "返回登录"
+    }
+  },
+  "greeting": {
+    "dawn": "凌晨了！",
+    "morning": "上午好！",
+    "afternoon": "下午好！",
+    "evening": "晚上好！"
+  },
+  "exceptionPage": {
+    "403": "抱歉，您无权访问该页面",
+    "404": "抱歉，您访问的页面不存在",
+    "500": "抱歉，服务器出错了",
+    "gohome": "返回首页"
+  },
+  "menus": {
+    "login": {
+      "title": "登录"
+    },
+    "register": {
+      "title": "注册"
+    },
+    "forgetPassword": {
+      "title": "忘记密码"
+    },
+    "outside": {
+      "title": "内嵌页面"
+    },
+    "dashboard": {
+      "title": "仪表盘",
+      "console": "工作台"
+    },
+    "result": {
+      "title": "结果页面",
+      "success": "成功页",
+      "fail": "失败页"
+    },
+    "exception": {
+      "title": "异常页面",
+      "forbidden": "403",
+      "notFound": "404",
+      "serverError": "500"
+    },
+    "system": {
+      "title": "系统管理",
+      "user": "用户管理",
+      "role": "角色管理",
+      "userCenter": "个人中心",
+      "menu": "菜单管理"
+    }
+  },
+  "tpot": {
+    "menus": {
+      "security": "安全运营",
+      "securityOverview": "安全运营总览",
+      "attackLogs": "攻击日志",
+      "sourceIps": "攻击源 IP",
+      "countries": "国家统计",
+      "serviceTypes": "服务类型",
+      "ops": "系统运维",
+      "systemInfo": "运维总览",
+      "resourceMonitor": "资源监控",
+      "collectorStatus": "采集链路"
+    },
+    "common": {
+      "query": "查询",
+      "reset": "重置",
+      "refresh": "刷新",
+      "details": "详情",
+      "copyIp": "复制 IP",
+      "copyIoc": "复制 IOC",
+      "copyJson": "复制 JSON",
+      "copied": "已复制",
+      "copyFailed": "复制失败，请重试",
+      "none": "无",
+      "unavailable": "未接入",
+      "updated": "更新于",
+      "rows": "条",
+      "total": "总计",
+      "currentPage": "当前页",
+      "all": "全部",
+      "noData": "暂无数据",
+      "configured": "已配置",
+      "dependency": "采集依赖",
+      "recentEmpty": "最近 24 小时暂无攻击数据，可切换到“全部”查看历史攻击。",
+      "sourceIp": "源 IP",
+      "country": "国家",
+      "city": "城市",
+      "protocol": "协议",
+      "port": "端口",
+      "honeypot": "蜜罐类型",
+      "status": "状态",
+      "time": "时间",
+      "asOrg": "AS 组织",
+      "relatedProtocols": "涉及协议",
+      "relatedPorts": "涉及端口",
+      "attackCount": "攻击次数",
+      "rank": "排名",
+      "lastSeen": "最后出现",
+      "topProtocol": "主要协议",
+      "lastAttackTime": "最后攻击时间",
+      "lastMinute": "最近 1 分钟",
+      "lastHour": "最近 1 小时",
+      "last24Hours": "最近 24 小时",
+      "oneMinute": "1 分钟",
+      "oneHour": "1 小时",
+      "twentyFourHours": "24 小时",
+      "times": "{count} 次",
+      "attackTimes": "{count} 次攻击",
+      "rowsValue": "{count} 条"
+    },
+    "overview": {
+      "attackTrend": "最近 24 小时攻击趋势",
+      "protocolDistribution": "协议分布",
+      "topSourceIps": "攻击源 IP 排行",
+      "topCountries": "国家排行",
+      "latestAttacks": "最新攻击日志",
+      "totalAttacks": "总攻击数",
+      "topProtocolValue": "主要协议：{protocol}",
+      "realtimeCount": "实时攻击计数",
+      "hourlyActivity": "小时级攻击活跃度",
+      "lastAttackValue": "最后攻击：{time}",
+      "uniqueSourceIps": "唯一攻击源 IP",
+      "uniqueSourceIpsDesc": "去重源地址",
+      "uniqueCountries": "唯一国家数",
+      "uniqueCountriesDesc": "来源国家去重",
+      "topSourceIpMetric": "最高频攻击源 IP",
+      "topCountryMetric": "最高频国家",
+      "otherProtocol": "其他"
+    },
+    "sourceIps": {
+      "topSourceIp": "Top 源 IP",
+      "last24HoursStats": "按最近 24 小时统计",
+      "uniqueTargetPorts": "目标端口去重",
+      "ranking": "源 IP 攻击排行",
+      "topCount": "攻击源 IP 前 {count} 名",
+      "relatedCredentials": "关联用户名密码",
+      "firstSeen": "首次出现"
+    },
+    "countries": {
+      "topSourceCountry": "主要来源国家",
+      "commonProtocol": "该国家最常见协议",
+      "latestEventTime": "最近事件时间",
+      "ranking": "国家攻击排行",
+      "topCount": "国家统计前 {count} 名",
+      "countryCode": "国家代码"
+    },
+    "serviceTypes": {
+      "protocolPorts": "协议对应目标端口",
+      "relatedHoneypots": "涉及蜜罐",
+      "protocolHoneypots": "协议关联蜜罐类型",
+      "protocolAttackCount": "协议攻击次数",
+      "service": "服务",
+      "statistics": "服务类型统计",
+      "sourceIpCount": "源 IP 数"
+    },
+    "attackLogs": {
+      "range": "时间范围",
+      "sourceIp": "源 IP",
+      "sourceIpPlaceholder": "输入源 IP",
+      "country": "国家",
+      "countryPlaceholder": "输入国家或代码",
+      "protocol": "协议",
+      "protocolPlaceholder": "选择协议",
+      "destPort": "目标端口",
+      "portPlaceholder": "端口",
+      "keyword": "关键词",
+      "keywordPlaceholder": "IP、账号、路径、文档 ID",
+      "empty": "暂无攻击日志数据",
+      "apiError": "攻击日志接口不可用，请检查 FastAPI 与 MySQL 连接状态",
+      "portWarning": "目标端口必须是 1-65535 的单个数字",
+      "loadAllRows": "查询全部",
+      "allRowsLoaded": "已加载全部数据",
+      "partialRowsLoaded": "匹配结果共 {total} 条，超过一次性加载上限 {count} 条，已切换为分页查询",
+      "time": "时间",
+      "city": "城市",
+      "asn": "ASN",
+      "asOrg": "AS 组织",
+      "honeypot": "蜜罐类型",
+      "action": "攻击动作",
+      "status": "状态",
+      "username": "用户名",
+      "password": "密码",
+      "reputation": "IP 信誉",
+      "targetHost": "目标主机",
+      "docId": "文档 ID",
+      "operation": "操作",
+      "drawerTitle": "攻击详情",
+      "mysqlId": "MySQL ID",
+      "countryCity": "国家 / 城市",
+      "asnOrg": "ASN / AS 组织",
+      "protocolPort": "协议 / 端口",
+      "usernamePassword": "用户名 / 密码",
+      "target": "目标",
+      "elasticsearch": "Elasticsearch",
+      "logPath": "日志路径",
+      "rawJson": "原始事件 JSON",
+      "oneMinute": "1 分钟",
+      "oneHour": "1 小时",
+      "twentyFourHours": "24 小时",
+      "currentPageRows": "当前页 {count} 条",
+      "totalRows": "总计 {count} 条"
+    },
+    "systemInfo": {
+      "title": "系统运维总览",
+      "subtitle": "只展示 FastAPI、MySQL、Redis、Collector、SSH 隧道和主机资源的全局状态。",
+      "viewTrends": "查看趋势",
+      "refresh": "刷新总览",
+      "disabledTitle": "运维接口暂未配置。",
+      "disabledDesc": "启用 /api/admin/* 后将展示真实系统状态。",
+      "hostOverview": "主机资源概览",
+      "hostOverviewDesc": "当前 CPU、内存、磁盘和运行时间快照。",
+      "memory": "内存",
+      "disk": "磁盘",
+      "uptime": "运行时间",
+      "basicInfo": "系统基础信息",
+      "basicInfoDesc": "服务版本、运行环境和 API 入口。",
+      "adminUi": "Admin UI",
+      "environment": "运行环境",
+      "development": "开发环境",
+      "production": "生产环境",
+      "database": "数据库",
+      "fastapiVersion": "FastAPI 版本",
+      "portSummary": "关键端口简表",
+      "portSummaryDesc": "本机运行所需端口的在线状态。",
+      "viewCollector": "查看采集链路",
+      "service": "服务",
+      "host": "主机",
+      "port": "端口",
+      "state": "状态",
+      "description": "说明",
+      "apiService": "统一 API 服务",
+      "redisDesc": "WebSocket 与采集通知通道",
+      "localPortProbe": "本地端口探测",
+      "backendManaged": "后端托管运行",
+      "waitingRuntime": "等待运行条件",
+      "sshDesc": "Elasticsearch 本地隧道",
+      "hostResources": "主机资源",
+      "resourceUsage": "内存 {memory} / 磁盘 {disk}"
+      ,"fastapiBackend": "FastAPI 后端服务",
+      "attackMapDevServer": "攻击态势图开发服务",
+      "adminDevServer": "管理端开发服务",
+      "mysqlService": "MySQL 数据库服务",
+      "redisService": "Redis 通知通道",
+      "sshTunnelService": "Elasticsearch SSH 隧道"
+    },
+    "collector": {
+      "title": "采集链路详情",
+      "subtitle": "专注 Collector、SSH 隧道、Redis Stream 与 MySQL 写入链路，不展示通用主机资源概览。",
+      "refresh": "刷新链路",
+      "disabledTitle": "采集链路接口暂未配置。",
+      "disabledDesc": "Collector 由 FastAPI 后端托管；启用运维接口后可查看真实链路状态。",
+      "runtime": "Collector 运行时",
+      "sshTunnel": "SSH 隧道",
+      "redisStream": "Redis Stream",
+      "managedByLifespan": "FastAPI lifespan 托管",
+      "waitingOrStopped": "等待依赖或已停止",
+      "waitingTunnel": "等待隧道",
+      "redisQueue": "队列",
+      "mysqlWrite": "MySQL 写入",
+      "runtimeRows": "本轮后端 Collector 写入行数",
+      "recentWrite": "最近写入",
+      "fiveMinutes": "5 分钟",
+      "twentyFourHours": "24 小时",
+      "statusExplain": "运行状态解释",
+      "statusExplainDesc": "用于判断 Collector 当前停在哪个依赖或保护条件上。",
+      "currentStatus": "当前状态",
+      "waitingSshStatus": "等待 SSH",
+      "waitingRedisStatus": "等待 Redis",
+      "duplicateBlockedStatus": "重复实例已阻止",
+      "lastError": "最近错误",
+      "waitingSshExplain": "SSH 64298 未连通，无法读取 Elasticsearch。",
+      "waitingRedisExplain": "Redis 不可用，采集通知无法发布。",
+      "duplicateExplain": "已有 Collector 持有单实例锁，阻止重复写入。",
+      "runningMessage": "后端 Collector 正在运行，并将 MySQL 写入发布到 Redis Stream。",
+      "waitingSshMessage": "Collector 正在等待本地 Elasticsearch SSH 隧道。",
+      "waitingRedisMessage": "Collector 正在等待 Redis 通知通道恢复。",
+      "waitingMysqlMessage": "Collector 正在等待 MySQL 写入链路恢复。",
+      "startingMessage": "Collector 正在启动并检查依赖服务。",
+      "disabledMessage": "Collector 自动启动已关闭，当前不会由后端自动拉起。",
+      "stoppedMessage": "Collector 当前未运行，且没有处于依赖等待状态。",
+      "errorMessage": "Collector 运行异常，请结合最近错误和依赖状态继续排查。",
+      "duplicateMessage": "已有 Collector 实例持有锁，当前实例停止重复写入。",
+      "pendingQueue": "待发布队列",
+      "transportValue": "传输方式：{value}",
+      "mysqlWriteLink": "MySQL 写入链路",
+      "mysqlWriteLinkDesc": "只读展示 Collector 写入 MySQL 后的最新链路字段。",
+      "targetTable": "目标表",
+      "rowsWritten": "已写入行数",
+      "latestEventTime": "最新事件时间",
+      "latestMysqlWriteTime": "最新 MySQL 写入时间",
+      "lastMinuteRows": "最近 1 分钟写入",
+      "queueValue": "队列 {count}",
+      "periodRows": "{period} {count} 条"
+    },
+    "resourceMonitor": {
+      "title": "资源监控",
+      "charts": "图表",
+      "chartCount": "{count} 张图表",
+      "server": "云服务器",
+      "collector": "采集器",
+      "serverUsage": "服务器使用率",
+      "cpuUsage": "CPU 使用率",
+      "memoryUsage": "内存使用率",
+      "diskUsage": "磁盘使用率",
+      "avgMax": "平均 {avg} / 最大 {max}",
+      "seriesSummary": "{name} 最新 {latest} / 平均 {avg} / 最大 {max}",
+      "disabledTitle": "资源监控接口暂未配置。",
+      "disabledDesc": "后续实现 /api/admin/monitor/* 后将展示真实指标。",
+      "empty": "暂无监控数据"
+    },
+    "collectorDelay": {
+      "title": "同步延迟与写入速率",
+      "subtitle": "展示采集延迟、最近写入量和短周期趋势。",
+      "ingestDelay": "采集延迟",
+      "insertedRecords": "入库记录",
+      "delayTrend": "采集延迟趋势",
+      "writeRate": "最近写入速率",
+      "insertedRecordCount": "入库记录数",
+      "normal": "同步正常",
+      "slight": "轻微延迟",
+      "abnormal": "延迟异常"
+    },
+    "collectorPipeline": {
+      "title": "采集链路时间线",
+      "subtitle": "Elasticsearch 通过隧道进入后端 Collector，再写入 MySQL 并推送 Redis Stream。",
+      "waitingEsIndex": "等待最新 ES 索引",
+      "manualTunnel": "隧道需手动建立，后端不输入 SSH 密码",
+      "latestMysqlWrite": "最新 MySQL 写入",
+      "latestAttack": "最新攻击事件",
+      "latestDocId": "最新 es_doc_id",
+      "last24HoursAdded": "最近 24 小时新增"
+    },
+    "collectorRecords": {
+      "title": "最新 10 条入库记录",
+      "subtitle": "用于核对 ES 文档、入库时间和攻击事件字段。",
+      "createdAt": "入库时间",
+      "eventTime": "事件时间",
+      "esIndex": "ES 索引"
+    },
+    "monitorToolbar": {
+      "range": "时间范围",
+      "interval": "粒度",
+      "autoRefresh": "自动刷新",
+      "oneHour": "1小时",
+      "threeHours": "3小时",
+      "sixHours": "6小时",
+      "twelveHours": "12小时",
+      "oneDay": "1天",
+      "threeDays": "3天",
+        "sevenDays": "7天",
+        "fourteenDays": "14天",
+        "custom": "自定义",
+        "customRange": "自定义时间",
+        "startTime": "开始时间",
+        "endTime": "结束时间",
+        "to": "至",
+        "everyMinute": "每分钟",
+        "everyFiveMinutes": "每 5 分钟",
+        "everyHour": "每小时",
+      "off": "关闭",
+      "thirtySeconds": "30秒"
+    },
+    "display": {
+      "status": {
+        "blocked": "已阻断",
+        "failed": "失败",
+        "successful": "成功",
+        "connection": "连接",
+        "unknown": "未知"
+      },
+      "action": {
+        "login": "登录尝试",
+        "command": "命令执行",
+        "request": "HTTP 请求",
+        "download": "下载尝试",
+        "connection": "连接探测",
+        "probe": "探测",
+        "scan": "扫描",
+        "unknown": "未知"
+      },
+      "reputation": {
+        "knownAttacker": "已知攻击者",
+        "bot": "机器人",
+        "crawler": "爬虫",
+        "scanner": "扫描器",
+        "unknown": "未知"
+      },
+      "resourceStatus": {
+        "online": "在线",
+        "running": "运行中",
+        "active": "活跃",
+        "connected": "已连接",
+        "configured": "已配置",
+        "warning": "警告",
+        "delayed": "延迟",
+        "stopped": "停止",
+        "disabled": "已禁用",
+        "manual": "手动模式",
+        "starting": "启动中",
+        "waitingForSsh": "等待 SSH",
+        "waitingForRedis": "等待 Redis",
+        "waitingForMysql": "等待 MySQL",
+        "duplicateBlocked": "重复实例已阻止",
+        "error": "异常",
+        "offline": "离线",
+        "disconnected": "未连接",
+        "unknown": "未知",
+        "tunnelRequired": "需要隧道"
+      }
+    }
+  },
+  "table": {
+    "form": {
+      "reset": "重置",
+      "submit": "提交"
+    },
+    "searchBar": {
+      "reset": "重置",
+      "search": "查询",
+      "expand": "展开",
+      "collapse": "收起",
+      "searchInputPlaceholder": "请输入",
+      "searchSelectPlaceholder": "请选择"
+    },
+    "selection": "选择",
+    "sizeOptions": {
+      "small": "紧凑",
+      "default": "默认",
+      "large": "宽松"
+    },
+    "column": {
+      "selection": "勾选",
+      "expand": "展开",
+      "index": "序号"
+    },
+    "zebra": "斑马纹",
+    "border": "边框",
+    "headerBackground": "表头背景"
+  }
+}
